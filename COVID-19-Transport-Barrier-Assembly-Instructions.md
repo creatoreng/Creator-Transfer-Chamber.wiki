@@ -31,6 +31,7 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 1. Install Set-Screws
    > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_10-55-44.png)
 
+***
 
 ## Assemble top conveyor ends (2X)
 1. Install mount shaft, U-channel, and fasteners
@@ -40,6 +41,7 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 1. Repeat at opposite end
    > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-05-58.png)
 
+***
 
 ## Outer Frame Assembly
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-30-11.png)
@@ -49,6 +51,7 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 1. Attach cross brace
    > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-42-48.png)
 
+***
 
 ## Top outer frame
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-07-36.png)
@@ -60,11 +63,13 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 1. Attach top section to lower section
    > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-18-58.png)
 
+***
 
 ## Inner Frame Assembly
 1. Attach upper frame rails to vertical rails, install cross braces
    > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-51-21.png)
 
+***
 
 ## Conveyor Drive Assembly
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_14-03-22.png)
@@ -86,8 +91,15 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 1. Route and install belt
    > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_15-25-00.png)
 
+***
 
 ## Fan Wiring
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/00%20Archive/2020-03-21_12-59-48.png)
 
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/01%20Fan%20Install%20and%20Control/Fan%20Wiring%20Image.jpg)
+
+***
+
+![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)
+
+The documentation for "Creator Transfer Chamber" by Creator, Inc. is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
