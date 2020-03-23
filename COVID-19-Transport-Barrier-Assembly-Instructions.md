@@ -1,5 +1,7 @@
 # Transport Barrier Design
 
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/complete%20assembly.png)
+
 ### Part Files
 ASY of the Creator Transfer Chamber in STP file format. To access top-level, open
 [Creator Transfer Chamber Top Level Asy RT044383-01 Nonfood Zone.stp](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/02%20STEP%20Exports/Released/Creator%20Transfer%20Chamber%20Top%20Level%20Asy%20RT044383-01%20Nonfood%20Zone.stp)
