@@ -1,1 +1,1 @@
-Welcome to the contactlesstakeout wiki!
+[Assembly Instructions](https://github.com/creatoreng/Creator-Transfer-Chamber/wiki/COVID-19-Transport-Barrier-Assembly-Instructions)
