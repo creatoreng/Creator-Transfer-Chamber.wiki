@@ -94,11 +94,11 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 ***
 
 ## Rear Vertical Door
-![Rear Vertical Door](00 Assets/00 Assembly Images/RearDoor_SB044859.PNG)
+![Rear Vertical Door](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/RearDoor_SB044859.PNG)
 ***
 
 ## Transfer Chamber Enclosure's Right Panel
-![Right Enclosure Door - SB044691](00 Assets/00 Assembly Images/RightSideDoor_SB044691.PNG)
+![Right Enclosure Door - SB044691](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/RightSideDoor_SB044691.PNG)
 ***
 
 
