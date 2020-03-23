@@ -90,6 +90,21 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 
 ***
 
+## Front Enclosure Wall
+***
+
+## Rear Vertical Door
+***
+
+## Transfer Chamber Enclosure's Right Panel
+
+***
+
+
+
+
+
+
 ## Fan Wiring
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/00%20Archive/2020-03-21_12-59-48.png)
 
