@@ -107,6 +107,11 @@ For the push rod, you will need to tap 10-32 to receive threaded rod end.  We im
 ***
 
 
+## Transfer Chamber's Link
+Installation can be done in the configuration which has the front door open.  This will allow you access to both sides of the linkage
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/Linkage_Bushing_Assembly.PNG)
+*Notes: Depending on your 3D printer's performance, the 10-32 through bores might be tight.  We were able to lightly turn bolt to allow for installation.
+***
 
 
 ## Fan Wiring
