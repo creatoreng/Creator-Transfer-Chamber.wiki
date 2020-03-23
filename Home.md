@@ -1,4 +1,4 @@
-[Assembly Instructions](https://github.com/creatoreng/Creator-Transfer-Chamber/wiki/COVID-19-Transport-Barrier-Assembly-Instructions)
+[Assembly Instructions](https://github.com/creatoreng/Creator-Transfer-Chamber/wiki/COVID-19-Transfer-Chamber-Assembly-Instructions)
 
 ***
 
