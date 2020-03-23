@@ -115,14 +115,14 @@ Installation can be done in the configuration which has the front door open.  Th
 
 ### Transfer Chamber's Linkage Position
 The critical positions are 
-1.) Vertical and horizontal position of the door's rod-end.
-     Values from top interior edge of front door are:
-         Vertical = 100mm (3-15/16")
-         Horizontal = 100mm (3-15/16")
-2.) Vertical position of the linear push rod
-     From the top for the enclosure frame (no acrylic on) = 
-3.) (Less important) Horizontal positions of the linear bushing
-     Bushings Edges should be X and Y.
+1.) Vertical and horizontal position of the door's rod-end.  
+     Values from top interior edge of front door are:  
+         Vertical = 100mm (3-15/16")  
+         Horizontal = 100mm (3-15/16")  
+2.) Vertical position of the linear push rod  
+     From the top for the enclosure frame (no acrylic on) =   
+3.) (Less important) Horizontal positions of the linear bushing  
+     Bushings Edges should be X and Y.  
      
     To fabricate and mount linear bushings:  
      1. Place 1/2" Rod through both bushings (this aligns them) 
