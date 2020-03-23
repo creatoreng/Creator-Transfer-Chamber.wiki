@@ -1,6 +1,6 @@
 [Assembly Instructions](https://github.com/creatoreng/Creator-Transfer-Chamber/wiki/COVID-19-Transfer-Chamber-Assembly-Instructions)
 
-[Operations Instructions](https://github.com/creatoreng/Creator-Transfer-Chamber/wiki/COVID-19-Transfer-Chamber-Assembly-Instructions)
+[Operations Instructions](https://github.com/creatoreng/Creator-Transfer-Chamber/wiki/Operation,-Care,-and-Maintenance)
 
 ***
 
