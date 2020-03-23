@@ -8,11 +8,8 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 
 - Note, BOM is complete in unique hardware needed.  
 - Omitted: 
-  - fastening hardware for acrylic;   We recommend:
-    - For 1” 80-20: Spring-Tab Nut with Button Head; McMaster-Carr: 47065T383
-    - For 1.5” 80-20: Drop-in Nut with Spring Tab, 5/16"-18 Thread Size; McMaster-Carr: 47065T229
   - fastening hardware which is supplied with 80-20 brackets
-  - 24V power supply for fan power
+  - 24V power supply for fan power (you'll need one with a minimum of 3A output)
 
 ### BOM
 [Barrier Conveyor BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Barrier%20Conveyor%20BOM.xlsx)
