@@ -1,8 +1,8 @@
 # Transport Barrier Design
 
-## Part Files
-ASY of the Creator Transfer Chamber in STP file format.  To access top-level, select:
-Creator Transfer Chamber Top Level Asy RT044383-01.stp
+### Part Files
+ASY of the Creator Transfer Chamber in STP file format. To access top-level, open
+[Creator Transfer Chamber Top Level Asy RT044383-01 Nonfood Zone.stp](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/02%20STEP%20Exports/Released/Creator%20Transfer%20Chamber%20Top%20Level%20Asy%20RT044383-01%20Nonfood%20Zone.stp)
 
 - Note, BOM is complete in unique hardware needed.  
 - Omitted: 
@@ -12,46 +12,80 @@ Creator Transfer Chamber Top Level Asy RT044383-01.stp
   - fastening hardware which is supplied with 80-20 brackets
   - 24V power supply for fan power
 
-## BOM
-(TODO - link to BOM)
+### BOM
+[Barrier Conveyor BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Barrier%20Conveyor%20BOM.xlsx)
 
 # Assembly Instructions
 
-### Assemble top conveyor pulley brackets (2X)
+## Assemble top conveyor pulley brackets (2X)
 1. Install Bearings, Tap Holes
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_10-46-45.png)
 1. Install Center Pulley
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_10-51-05.png)
 1. Install Shaft
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_10-52-16.png)
 1. Install End Pulleys
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_10-55-04.png)
 1. Install Set-Screws
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_10-55-44.png)
 
-### Assemble top conveyor ends (2X)
+
+## Assemble top conveyor ends (2X)
 1. Install mount shaft, U-channel, and fasteners
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_11-32-14.png)
 1. Install edge support brackets
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_11-39-32.png)
 1. Repeat at opposite end
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-05-58.png)
 
-### Outer Frame Assembly
+
+## Outer Frame Assembly
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-30-11.png)
+
 1. Install anti-slip leveling feet
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-33-35.png)
 1. Attach cross brace
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-42-48.png)
 
-### Top outer frame
+
+## Top outer frame
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-07-36.png)
+
 1. Attach front brace and plate
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_12-58-04.png)
 1. Attach rear brace
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-05-03.png)
 1. Attach top section to lower section
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-18-58.png)
 
-### Inner Frame Assembly
+
+## Inner Frame Assembly
 1. Attach upper frame rails to vertical rails, install cross braces
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_13-51-21.png)
 
-### Conveyor Drive Assembly
+
+## Conveyor Drive Assembly
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_14-03-22.png)
+
 1. Assemble crank handle
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_14-07-06.png)
 1. Assemble shaft
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_14-15-51.png)
 1. Assemble side brackets (2X, each type)
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_14-26-20.png)
 1. Assemble side bracket assemblies, rollers, and handle
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_14-45-52.png)
 1. Assemble inner assembly to outer frame
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_15-02-46.png)
 1. Check gap of inner assembly to outer frame
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_15-04-46.png)
 1. Attach top conveyor
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_15-20-20.png)
 1. Route and install belt
+   > ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/2020-03-20_15-25-00.png)
 
-### Fan Wiring
-Wiring Diagram
 
-### Install Image
+## Fan Wiring
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/00%20Archive/2020-03-21_12-59-48.png)
+
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/01%20Fan%20Install%20and%20Control/Fan%20Wiring%20Image.jpg)
