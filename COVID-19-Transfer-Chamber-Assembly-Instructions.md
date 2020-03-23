@@ -101,7 +101,10 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 ![Right Enclosure Door - SB044691](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/RightSideDoor_SB044691.PNG)
 ***
 
-
+## Transfer Chamber's Linear Push Rod 
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/LinearPushRod_SB044865.PNG)
+For the push rod, you will need to tap 10-32 to receive threaded rod end.  We implemented a jam nut to prevent anti-rotation; though adding loctite (not red) would be recommended.
+***
 
 
 
