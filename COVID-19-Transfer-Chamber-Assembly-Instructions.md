@@ -100,18 +100,38 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 ## Transfer Chamber Enclosure's Right Panel
 ![Right Enclosure Door - SB044691](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/RightSideDoor_SB044691.PNG)
 ***
+## Transfer Chamber's Linkage Asy Notes:
 
-## Transfer Chamber's Linear Push Rod 
+### Transfer Chamber's Linear Push Rod 
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/LinearPushRod_SB044865.PNG)
 For the push rod, you will need to tap 10-32 to receive threaded rod end.  We implemented a jam nut to prevent anti-rotation; though adding loctite (not red) would be recommended.
 ***
 
-
-## Transfer Chamber's Link
+### Transfer Chamber's Link
 Installation can be done in the configuration which has the front door open.  This will allow you access to both sides of the linkage
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/Linkage_Bushing_Assembly.PNG)
 *Notes: Depending on your 3D printer's performance, the 10-32 through bores might be tight.  We were able to lightly turn bolt to allow for installation.
 ***
+
+### Transfer Chamber's Linkage Position
+The critical positions are 
+1.) Vertical and horizontal position of the door's rod-end.
+     Values from top interior edge of front door are:
+         Vertical = 100mm (3-15/16")
+         Horizontal = 100mm (3-15/16")
+2.) Vertical position of the linear push rod
+     From the top for the enclosure frame (no acrylic on) = 
+3.) (Less important) Horizontal positions of the linear bushing
+     Bushings Edges should be X and Y.
+     
+    To fabricate and mount linear bushings:  
+     1. Place 1/2" Rod through both bushings (this aligns them) 
+     2. Align bushings to 80-20 mounting bracket (lightly clamp) with spacing from values above.
+     3. Use 1/8" drill bit to make 4 small centermarks into the 80-20 mounting bracker per linear bushing  
+     4. Unclamp bushings, use tap-drill for 4-40 and drill at least 3/4" deep; tap w/ 4-40 greater than 1/2" deep  
+
+
+
 
 
 ## Fan Wiring
