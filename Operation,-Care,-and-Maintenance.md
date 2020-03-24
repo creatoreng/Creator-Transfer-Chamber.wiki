@@ -17,7 +17,7 @@ Intended operation is as follows:
 5.) Proceed to advance conveyor until food container is able to be accepted by recipient.  
 6.) Once complete, retract push-rod until front door is closed fully.  
 
-## Care & Maintenance
+## Care & Maintenance:
 Fill a bucket with Quaternary solution; ensure that the belt is submersed.  We recommend checking fill-level daily (it should be well above the lower pulley member).  Please read the instructions of the particular solution to determination the concentration level necessary against targeted pathogen.  
 
 [EPA Listing of disinfectants for use against COVID-19](https://www.epa.gov/pesticide-registration/list-n-disinfectants-use-against-sars-cov-2)   
