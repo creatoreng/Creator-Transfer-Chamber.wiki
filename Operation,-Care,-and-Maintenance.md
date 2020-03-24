@@ -16,4 +16,4 @@ Intended operation is as follows:
 ## Care & Maintenance
 Fill a bucket with Quaternary solution; ensure that the belt is submersed.  We recommend checking fill-level daily (it should be well above the lower pulley member).  Please read the instructions of the particular Quaternary solution to determination the concentration level necessary to act as a virucide.  
 
-Please sanitize often the human-facing features, such as: handle, push-rod, and doors. 
+Please sanitize the human-facing features often, such as: handle, push-rod, and doors. 
