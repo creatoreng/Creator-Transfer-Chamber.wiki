@@ -45,8 +45,8 @@ In addition, you will also need to have the ability to do the following processe
 Feel free to use whatever breadboard/perfboard you wish for this project.
 
 **Tools**  
-> Soldering Iron
-> Wire (whatever is suitable for your board, somewhere b/w 22-24 Gauge makes sense)
+> Soldering Iron  
+> Wire (whatever is suitable for your board, somewhere b/w 22-24 Gauge makes sense)  
 > *Optional* Molex crimp connectors
 
 
@@ -169,7 +169,7 @@ The critical positions are:
     To fabricate the mount for the linear bushings:  
      1. Place 1/2" Rod through both bushings (this aligns them) 
      2. Align bushings to 80-20 mounting bracket (lightly clamp) with spacing from values above.
-     3. Use 1/8" drill bit to make 4 small centermarks into the 80-20 mounting bracker per linear bushing  
+     3. Use 1/8" drill bit to make 4 small centermarks into the 80-20 mounting bracket per linear bushing  
      4. Unclamp bushings, use tap-drill for 4-40 and drill at least 3/4" deep; tap w/ 4-40 greater than 1/2" deep  
 
 
