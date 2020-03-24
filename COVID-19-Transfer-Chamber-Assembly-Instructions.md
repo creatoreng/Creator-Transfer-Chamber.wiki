@@ -8,7 +8,7 @@ Assembly of the Creator Transfer Chamber is in the STP file format. To access to
 
 - Omitted from BOM: 
   - fastening hardware which is supplied with 80-20 brackets
-  - 24V power supply for fan power (you'll need one with a minimum of 3A output)
+  - 24V power supply for fan power (you'll need one with a minimum of 5A output)
 
 ### BOM 
 
