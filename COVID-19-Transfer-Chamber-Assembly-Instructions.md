@@ -13,13 +13,15 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
 
 ### BOM 
 
-####(physical hardware)
+#### Physical hardware  
 Document below contains the BOM, information about tools and processes necessary, and a list of vendors which we used.  The tools that we had available might be different than yours; as a result, we listed alternative fabricating methods.
 
 [Barrier Conveyor BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Barrier%20Conveyor%20BOM.xlsx)
 
-#### Fan Board
 
+
+#### Fan Board
+[Fan - Electrical BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Fan%20-%20Electrical%20BOM.xlsx
 
 
 
@@ -123,7 +125,7 @@ Installation can be done in the configuration which has the front door open.  Th
 ***
 
 ### Transfer Chamber's Linkage Position
-The critical positions are 
+The critical positions are: 
 1.) Vertical and horizontal position of the door's rod-end.  
      Values from top interior edge of front door are:  
          Vertical = 100mm (3-15/16")  
@@ -132,6 +134,11 @@ The critical positions are
      From the top for the enclosure frame (no acrylic on) =   
 3.) (Less important) Horizontal positions of the linear bushing  
      Bushings Edges should be X and Y.  
+
+
+
+
+![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/Linkage_Positioning_Relationship.PNG)
      
     To fabricate and mount linear bushings:  
      1. Place 1/2" Rod through both bushings (this aligns them) 
