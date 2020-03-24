@@ -18,10 +18,36 @@ Document below contains the BOM, information about tools and processes necessary
 
 [Barrier Conveyor BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Barrier%20Conveyor%20BOM.xlsx)
 
+**Tools**  
+>Imperial Allen Key Set  
+>Small Diam Wrench Set (Imperial)  
+>Phillips screw drivers
+>If modifying stock belt: Belt lacing kit -> see alternative parts  
+>Sealant (RTV) and Caulking gun/tools for sealing interfaces  
+>Drilling & Tapping:  
+  5/8" Diam. or greater drill bit (aluminum)  
+  10-32 Tap & Tap-Drill  
+  4-40 Tap & Tap-Drill  
+  1/4 - 20 Tap & Tap-Drill  
+  M5x0.8 Tap & Tap-Drill  
 
+In addition, you will also need to have the ability to do the following processes (please see the BOM for more feedback on the processes):
+ >Cutting 80-20
+ >Acrylic cutting
+ >Chopping Metal Rod + Tapping
+ >FDM Printing
 
-#### Fan Board
-[Fan - Electrical BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Fan%20-%20Electrical%20BOM.xlsx
+***
+
+#### Fan Electrical Control Board
+[Fan - Electrical BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Fan%20-%20Electrical%20BOM.xlsx)
+
+Feel free to use whatever breadboard/perfboard you wish for this project.
+
+**Tools**  
+> Soldering Iron
+> Wire (whatever is suitable for your board, somewhere b/w 22-24 Gauge makes sense)
+> *Optional* Molex crimp connectors
 
 
 
@@ -140,7 +166,7 @@ The critical positions are:
 
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/Linkage_Positioning_Relationship.PNG)
      
-    To fabricate and mount linear bushings:  
+    To fabricate the mount for the linear bushings:  
      1. Place 1/2" Rod through both bushings (this aligns them) 
      2. Align bushings to 80-20 mounting bracket (lightly clamp) with spacing from values above.
      3. Use 1/8" drill bit to make 4 small centermarks into the 80-20 mounting bracker per linear bushing  
