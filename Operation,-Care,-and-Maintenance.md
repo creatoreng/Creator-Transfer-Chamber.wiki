@@ -3,7 +3,7 @@
 This page discusses how to operate, care, and maintain the Creator Transfer Chamber.
 
 
-# Operation (per order):
+## Operation (per order):
 Intended operation is as follows:
 *Initial state is doors down
 1.) Operator loads food container onto conveyor either with operator facing (rear door) open or closed.
@@ -13,5 +13,5 @@ Intended operation is as follows:
 5.) Proceed to advance conveyor until food container is able to be accepted by recipient.
 6.) Once complete, retract push-rod until front door is closed fully.
 
-# Care & Maintenance
+## Care & Maintenance
 1.) We have a bucket filled with a Quaternary solution which the conveyor belt is dipped into.  We recommend checking fill-level daily (it should be well above the lower pulley member).  
