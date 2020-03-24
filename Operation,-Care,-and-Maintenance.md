@@ -14,6 +14,8 @@ Intended operation is as follows:
 6.) Once complete, retract push-rod until front door is closed fully.  
 
 ## Care & Maintenance
-Fill a bucket with Quaternary solution; ensure that the belt is submersed.  We recommend checking fill-level daily (it should be well above the lower pulley member).  Please read the instructions of the particular Quaternary solution to determination the concentration level necessary to act as a virucide.  
+Fill a bucket with Quaternary solution; ensure that the belt is submersed.  We recommend checking fill-level daily (it should be well above the lower pulley member).  Please read the instructions of the particular solution to determination the concentration level necessary against targeted pathogen.  
+
+[EPA Listing of disinfectants for use against COVID-19](https://www.epa.gov/pesticide-registration/list-n-disinfectants-use-against-sars-cov-2)   
 
 Please sanitize the human-facing features often, such as: handle, push-rod, and doors. 
