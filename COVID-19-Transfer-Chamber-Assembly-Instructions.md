@@ -12,6 +12,8 @@ ASY of the Creator Transfer Chamber in STP file format. To access top-level, ope
   - 24V power supply for fan power (you'll need one with a minimum of 3A output)
 
 ### BOM
+Document below contains the BOM, information about tools and processes necessary, and a list of vendors which we used.  The tools that we had available might be different than yours; as a result, we listed alternative fabricating methods.
+
 [Barrier Conveyor BOM.xlsx](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/03%20BOM/Barrier%20Conveyor%20BOM.xlsx)
 
 # Assembly Instructions
