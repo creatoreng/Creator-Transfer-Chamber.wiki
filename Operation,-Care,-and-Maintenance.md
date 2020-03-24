@@ -14,4 +14,4 @@ Intended operation is as follows:
 6.) Once complete, retract push-rod until front door is closed fully.  
 
 ## Care & Maintenance
-1.) Fil a bucket with Quaternary solution; ensure that the belt is submersed.  We recommend checking fill-level daily (it should be well above the lower pulley member).  Please read the instructions of the particular Quaternary solution to determination the concentration level necessary to act as a virucide.    
+1.) Fill a bucket with Quaternary solution; ensure that the belt is submersed.  We recommend checking fill-level daily (it should be well above the lower pulley member).  Please read the instructions of the particular Quaternary solution to determination the concentration level necessary to act as a virucide.    
