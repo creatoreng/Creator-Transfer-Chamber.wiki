@@ -3,11 +3,10 @@
 ![](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/complete%20assembly.png)
 
 ### Part Files
-ASY of the Creator Transfer Chamber in STP file format. To access top-level, open
+Assembly of the Creator Transfer Chamber is in the STP file format. To access top-level, open
 [Creator Transfer Chamber Top Level Asy RT044383-01 Nonfood Zone.stp](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/02%20STEP%20Exports/Released/Creator%20Transfer%20Chamber%20Top%20Level%20Asy%20RT044383-01%20Nonfood%20Zone.stp)
 
-- Note, BOM is complete in unique hardware needed.  
-- Omitted: 
+- Omitted from BOM: 
   - fastening hardware which is supplied with 80-20 brackets
   - 24V power supply for fan power (you'll need one with a minimum of 3A output)
 
@@ -47,7 +46,7 @@ Feel free to use whatever breadboard/perfboard you wish for this project.
 **Tools**  
 > Soldering Iron  
 > Wire (whatever is suitable for your board, somewhere b/w 22-24 Gauge makes sense)  
-> *Optional* Molex crimp connectors
+> *Optional* Molex SL crimp connectors
 
 
 
@@ -129,6 +128,9 @@ The assembly instructions show the critical build processes for the Transfer Cha
 ***
 
 ## Front Enclosure Wall
+![Front Enclosure Wall](https://github.com/creatoreng/Creator-Transfer-Chamber/blob/master/00%20Assets/00%20Assembly%20Images/OuterFrame-SB044598.PNG)
+
+
 ***
 
 ## Rear Vertical Door
@@ -160,9 +162,8 @@ The critical positions are:
          Vertical = 100mm (3-15/16")  
          Horizontal = 100mm (3-15/16")  
 2.) Vertical position of the linear push rod  
-     From the top for the enclosure frame (no acrylic on) =   153mm (6")
-3.) (Less important) Horizontal positions of the linear bushing  
-     from the left face of the closed customer-facing door.  Positions in the horizontal alignment are: 231.8mm (~9-1/8") & 452.5mm (17-13/16") 
+     From the top for the enclosure frame (no acrylic on) = 153mm (6")  
+3.) (Less important) Horizontal positions of the linear bushing from the left face of the closed customer-facing door.  Positions in the horizontal alignment are: 231.8mm (~9-1/8") & 452.5mm (17-13/16") respectively
 
 
 
