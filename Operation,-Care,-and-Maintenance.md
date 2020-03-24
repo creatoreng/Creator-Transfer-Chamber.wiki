@@ -2,6 +2,10 @@
 
 This page discusses how to operate, care, and maintain the Creator Transfer Chamber.
 
+## Useage:  
+
+The design and below-mentioned operation notes are intended for foods that are packaged both individually and in a overwrap. The design is not intended to be in contact with food, rather it is transport/conveyor for packaged foods.
+
 
 ## Operation (per order):
 Intended operation is as follows:
